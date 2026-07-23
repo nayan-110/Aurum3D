@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+gradio_client
+python-dotenv
+Pillow
+numpy
+trimesh
+pygltflib
